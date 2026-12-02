@@ -44,8 +44,7 @@ export default function SnapPortfolio() {
             start: "top top",
             end: `+=${sections.length * 100}%`,
             pin: true,
-            scrub: 1,
-            snap: 1 / (sections.length - 1),
+            scrub: 1.5,
             onUpdate: (self) => {
                 const index = Math.round(self.progress * (sections.length - 1));
                 setActiveIndex(index);

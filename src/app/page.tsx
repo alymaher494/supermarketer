@@ -43,11 +43,21 @@ export default function Home() {
 
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
-    ScrollTrigger.refresh();
+
+    // Multiple refreshes to ensure all dynamic sections (that mount on client) are captured
+    const timer1 = setTimeout(() => ScrollTrigger.refresh(), 100);
+    const timer2 = setTimeout(() => ScrollTrigger.refresh(), 500);
+    const timer3 = setTimeout(() => ScrollTrigger.refresh(), 1500);
+
+    return () => {
+      clearTimeout(timer1);
+      clearTimeout(timer2);
+      clearTimeout(timer3);
+    };
   }, [language]);
 
   return (
-    <main ref={container} className="min-h-screen bg-primary overflow-x-hidden" dir={isRTL ? "rtl" : "ltr"}>
+    <main ref={container} className="min-h-screen bg-primary" dir={isRTL ? "rtl" : "ltr"}>
       <Hero />
 
       <section className="py-32 container mx-auto px-6 text-center">

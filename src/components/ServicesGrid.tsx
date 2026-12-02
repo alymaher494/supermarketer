@@ -100,21 +100,27 @@ export default function ServicesGrid() {
         gsap.registerPlugin(ScrollTrigger);
 
         const ctx = gsap.context(() => {
-            gsap.from(".service-card", {
-                y: 40,
-                opacity: 0,
-                stagger: 0.1,
-                duration: 0.8,
-                ease: "circ.out",
-                scrollTrigger: {
-                    trigger: container.current,
-                    start: "top 80%"
+            gsap.fromTo(".service-card",
+                { y: 40, opacity: 0 },
+                {
+                    y: 0,
+                    opacity: 1,
+                    stagger: 0.1,
+                    duration: 0.8,
+                    ease: "circ.out",
+                    scrollTrigger: {
+                        trigger: container.current,
+                        start: "top 80%"
+                    }
                 }
-            });
+            );
+
+            // Refresh calculations to account for other sections' heights
+            ScrollTrigger.refresh();
         }, container);
 
         return () => ctx.revert();
-    }, []);
+    }, [language]);
 
     return (
         <section ref={container} className="py-32 bg-primary" dir={isRTL ? "rtl" : "ltr"}>
@@ -133,7 +139,6 @@ export default function ServicesGrid() {
                         <div
                             key={i}
                             className="service-card p-10 rounded-3xl border transition-all duration-500 group relative overflow-hidden bg-[#161616] border-white/10 hover:bg-secondary/15 hover:border-secondary/50 hover:shadow-[0_0_50px_-10px_rgba(165,7,7,0.4)]"
-                            style={{ opacity: 1 }}
                         >
                             {/* Decorative background glow */}
                             <div className={`absolute -top-20 w-40 h-40 bg-secondary/10 rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700 ${isRTL ? "-left-20" : "-right-20"}`} />

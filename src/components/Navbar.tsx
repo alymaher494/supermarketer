@@ -57,7 +57,7 @@ export default function Navbar() {
     return (
         <>
             <header
-                className={`fixed top-0 inset-x-0 w-full z-50 transition-all duration-300 ${scrolled ? "py-3 bg-[#161616]/80 backdrop-blur-md border-b border-white/5" : "py-4 md:py-6 bg-transparent"}`}
+                className={`fixed top-0 inset-x-0 w-full z-[100] transition-all duration-300 ${scrolled ? "py-3 bg-[#161616]/80 backdrop-blur-md border-b border-white/5" : "py-4 md:py-6 bg-transparent"}`}
             >
                 <div className="container mx-auto px-6 flex justify-between items-center">
                     {/* Logo */}
@@ -88,10 +88,10 @@ export default function Navbar() {
                     </nav>
 
                     {/* CTA + Mobile Trigger */}
-                    <div className="flex items-center gap-6">
-                        <Link href="/contact" className="hidden md:inline-flex items-center gap-3 bg-white text-black px-8 py-4 rounded-full text-base font-bold uppercase hover:bg-secondary transition-colors">
+                    <div className="flex items-center gap-4 md:gap-6">
+                        <Link href="/contact" className="hidden md:inline-flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full text-sm font-bold uppercase hover:bg-secondary transition-colors">
                             {t.contact}
-                            <ArrowRight size={18} className={isRTL ? "rotate-180" : ""} />
+                            <ArrowRight size={16} className={isRTL ? "rotate-180" : ""} />
                         </Link>
 
                         {/* Language Switcher */}

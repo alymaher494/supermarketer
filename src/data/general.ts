@@ -32,7 +32,7 @@ export const certificatesData = {
         { title: "الدروبشيبينغ عبر eBay", issuer: "ُyanfa3", image: "/images/certificates/ebay-dropshipping.jpg" }
     ],
     en: [
-        { title: "Pricing Management Fundamentals", issuer: "Edraak / Purdue University", image: "/images/certificates/pricing-fundamentals-ar.jpg" },
+        { title: "Pricing Management Fundamentals", issuer: "Edraak / Purdue University", image: "/images/certificates/pricing-fundamentals.jpg" },
         { title: "Pricing Excellence: Strategy & Execution", issuer: "almentor", image: "/images/certificates/pricing-excellence.jpg" },
         { title: "Go-to-Market Strategy", issuer: "LinkedIn Learning", image: "/images/certificates/go-to-market.jpg" },
         { title: "B2B Marketing on LinkedIn", issuer: "LinkedIn Learning", image: "/images/certificates/linkedin-b2b.jpg" },

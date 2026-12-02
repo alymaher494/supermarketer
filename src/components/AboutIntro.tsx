@@ -25,9 +25,9 @@ export default function AboutIntro() {
         en: {
             label: "About ",
             title: <>Mohamed Elsayed</>,
-            p1: <>I am Mohamed Elsayed, specializing in performance & growth marketing with over <strong className="text-white font-medium">5 years of experience</strong> helping brands in Egypt and the GCC scale profitably.</>,
-            p2: <>Focusing on <strong className="text-white">building systems</strong>, not just campaigns: combining data, creative testing, and clear unit economics.</>,
-            p3: "Managing monthly budgets above 1M SAR across E-commerce, perfumes, real estate, services, and F&B — always with a clear focus on ROAS, CAC, and long-term payback.",
+            p1: <>A digital marketing specialist with over <strong className="text-white font-medium">9 years of experience</strong> helping brands in Egypt and the GCC turn ad spend into profitable growth.</>,
+            p2: <>I build and optimize performance marketing systems across Meta, TikTok, Snapchat, and Google, focusing on ROAS, CAC, and ROI, rather than just clicks.</>,
+            p3: "Managing monthly budgets above 1M SAR across E-commerce, perfumes, real estate, services, and F&B — always with a clear focus on ROAS, CAC, and long-term profitability.",
             link: "Read Full Story"
         }
     };

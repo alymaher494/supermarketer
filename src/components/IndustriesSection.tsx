@@ -40,10 +40,11 @@ export default function IndustriesSection() {
                     ease: "none",
                     scrollTrigger: {
                         trigger: container.current,
-                        start: "top top",
+                        start: "top 10%",
                         end: () => `+=${scrollAmount}`,
                         scrub: 1,
                         pin: true,
+
                         invalidateOnRefresh: true,
                         anticipatePin: 1
                     }
@@ -217,13 +218,13 @@ export default function IndustriesSection() {
 
 
     return (
-        <section ref={container} className="relative h-screen bg-primary overflow-hidden flex flex-col justify-center py-16 md:py-24" dir="ltr">
+        <section ref={container} className="relative min-h-400px bg-primary overflow-hidden flex flex-col justify-start pt-[140px] md:pt-[180px] pb-16 md:pb-24" dir="ltr">
 
-            <div className={`container mx-auto px-6 md:px-24 mb-12 ${isRTL ? "text-right" : "text-left"}`}>
+            <div className={`container mx-auto px-3 md:px-24 mb-8 md:mb-12 ${isRTL ? "text-right" : "text-left"}`}>
                 <span className="text-secondary font-mono text-xs md:text-sm uppercase tracking-[0.3em] block mb-2 font-bold opacity-80">
                     {t.label}
                 </span>
-                <h2 className={`font-bold text-white leading-tight ${isRTL ? "text-3xl md:text-5xl" : "text-4xl md:text-7xl"}`}>
+                <h2 className={`font-bold text-white leading-tight ${isRTL ? "text-3xl md:text-5xl" : "text-3xl md:text-5xl lg:text-[3.2rem] xl:text-[3.5rem]"}`}>
                     {t.title}
                 </h2>
             </div>
@@ -235,7 +236,7 @@ export default function IndustriesSection() {
                 {t.industries.map((ind, i) => (
                     <div
                         key={i}
-                        className={`relative w-[300px] md:w-[480px] h-full rounded-2xl md:rounded-3xl border border-border-subtle/50 overflow-hidden group hover:border-secondary transition-all duration-700 bg-card/50`}
+                        className={`relative w-[300px] md:w-[480px] h-400px rounded-2xl md:rounded-3xl border border-border-subtle/50 overflow-hidden group hover:border-secondary transition-all duration-700 bg-card/50`}
                     >
                         {/* Background Image */}
                         <Image

@@ -41,8 +41,6 @@ export default function CertificatesGallery({ limit, showTitle = true }: Certifi
     };
     const t = content[language];
 
-    if (!mounted) return null;
-
     return (
         <section className={`py-24 bg-[#0a0a0a] relative overflow-hidden ${!showTitle ? 'pt-0' : ''}`}>
             {/* Background decorative elements */}

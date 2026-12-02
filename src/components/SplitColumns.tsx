@@ -24,7 +24,10 @@ export default function SplitColumns() {
                     end: "bottom bottom",
                     pin: leftCol.current,
                     pinSpacing: false,
+                    invalidateOnRefresh: true,
                 });
+
+                ScrollTrigger.refresh();
             });
         }, container);
 
@@ -66,18 +69,18 @@ export default function SplitColumns() {
             ),
             features: [
                 {
-                    title: "Analysis Before Spending",
-                    desc: "Before spending a single dollar, I analyze the market, competitors, and target audience to ensure ads deliver results.",
+                    title: "Research & Analysis",
+                    desc: "Before launching campaigns, market and competitor research is conducted to understand the product/service and identify target audiences.",
                     image: "/strategy_blueprint_v3_1771881257824.png"
                 },
                 {
-                    title: "Launch & Test Campaigns",
-                    desc: "Different ads on Facebook, Instagram, Google, and TikTok — then we see by the numbers what actually sells.",
+                    title: "Tracking Tools Integration",
+                    desc: "Ensuring all tracking tools are connected correctly, such as GTM - GA4 - Clarity - Pixels.",
                     image: "/hero_data_strategy_ai_1771881188950.png"
                 },
                 {
-                    title: "Continuous Optimization",
-                    desc: "Stop losing campaigns, repeat winners, and scale the budget smartly.",
+                    title: "Budgeting & Launching Test Campaigns",
+                    desc: "After completing the first two stages, we determine the appropriate budget and are ready to launch test campaigns across platforms.",
                     image: "/hero_performance_v3_1771881226946.png"
                 }
             ]

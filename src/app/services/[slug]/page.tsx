@@ -7,6 +7,17 @@ interface PageProps {
     params: Promise<{ slug: string }>;
 }
 
+export async function generateStaticParams() {
+    // Collect all IDs from all languages
+    const slugs = new Set<string>();
+    Object.values(servicesData).forEach(services => {
+        services.forEach(service => slugs.add(service.id));
+    });
+    return Array.from(slugs).map((slug) => ({
+        slug,
+    }));
+}
+
 export default async function ServiceDetail({ params }: PageProps) {
     const { slug } = await params;
     const service = servicesData.en.find((s) => s.id === slug);
