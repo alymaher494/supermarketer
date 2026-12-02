@@ -6,7 +6,7 @@ export const caseStudiesData = {
             "category": "جوجل",
             "headline": "إدارة ميزانيات ضخمة واستراتيجيات نمو لقطاع العقارات",
             "metric": { "label": "ريال إنفاق", "value": "4M+" },
-            "image": "https://landing.mtgar.com/real-estate-stats.png",
+            "image": "/images/case-studies/real-estate-stats.png",
             "challenge": "إدارة ميزانيات ضخمة لواحدة من أقوى الشركات العقارية، مع الحاجة لتحقيق عوائد استثمارية قوية ومستدامة ومبيعات ضخمة في سوق تنافسي.",
             "solution": "تنفيذ استراتيجية استهداف دقيقة متعددة القنوات مع التركيز على جودة العملاء المحتملين وتحسين مسارات التحويل لتحقيق أقصى استفادة من الإنفاق.",
             "results": [
@@ -23,7 +23,7 @@ export const caseStudiesData = {
             "category": "ميتا",
             "headline": "حملة متكاملة لبراند رائد حققت عائد ROAS 14x",
             "metric": { "label": "ROAS", "value": "14x" },
-            "image": "https://landing.mtgar.com/cosmetics-revenue.jpg",
+            "image": "/images/case-studies/cosmetics-revenue.png",
             "challenge": "براند رائد يحتاج للتوسع في مبيعات منتجات الميك اب ومزيلات العرق مع الحفاظ على ربحية عالية.",
             "solution": "استخدام استراتيجية استهداف دقيقة ومحتوى إبداعي يركز على فوائد المنتج، مع اختبار مستمر للجمهور والمحتوى.",
             "results": [
@@ -40,7 +40,7 @@ export const caseStudiesData = {
             "category": "تيك توك",
             "headline": "توسيع نطاق المبيعات لقطاع المنتجات الاستهلاكية والمناديل",
             "metric": { "label": "عملية شراء", "value": "6K" },
-            "image": "https://landing.mtgar.com/ecommerce-tissues.jpg",
+            "image": "/images/case-studies/ecommerce-tissues.png",
             "challenge": "الحاجة لزيادة مبيعات المنتجات الاستهلاكية بسرعة وتوسيع نطاق الوصول للجمهور المستهدف.",
             "solution": "إطلاق حملات أداء عالية الاستهداف عبر منصات الفيديو مع التركيز على العروض الجاذبة وسهولة الطلب.",
             "results": [
@@ -57,7 +57,7 @@ export const caseStudiesData = {
             "category": "جوجل",
             "headline": "نتائج استثنائية لعلامة مجوهرات فاخرة عبر إعلانات جوجل",
             "metric": { "label": "زيادة العائد", "value": "+250%" },
-            "image": "https://landing.mtgar.com/google-jewelry.png",
+            "image": "/images/case-studies/google-jewelry.png",
             "challenge": "تحسين أداء براند مجوهرات فاخرة وزيادة المبيعات من خلال قنوات البحث الذكية.",
             "solution": "استهداف الكلمات المفتاحية الاستراتيجية ونصوص إعلانية جذابة وصفحات هبوط محسّنة لزيادة معدل التحويل.",
             "results": [
@@ -74,7 +74,7 @@ export const caseStudiesData = {
             "category": "سناب شات",
             "headline": "نمو مستدام وتفاعل غير مسبوق عبر حملة سنوية متكاملة",
             "metric": { "label": "توسع الوصول", "value": "+190%" },
-            "image": "https://landing.mtgar.com/snapchat-balila.png",
+            "image": "/images/case-studies/snapchat-balila.png",
             "challenge": "بناء علاقة مستمرة مع العملاء وضمان حضور العلامة التجارية طوال العام (365 يومًا).",
             "solution": "تطوير محتوى إبداعي متجدد وأساليب تفاعلية تناسب جمهور سناب شات مع تحسين مستمر للأداء.",
             "results": [
@@ -91,7 +91,7 @@ export const caseStudiesData = {
             "category": "ميتا",
             "headline": "إدارة حملات متكاملة لبراند عطور سعودي عريق",
             "metric": { "label": "الوصول", "value": "2.25M" },
-            "image": "https://landing.mtgar.com/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D9%84%D9%84%D8%B9%D9%88%D8%AF.png",
+            "image": "/saudi-oud.png",
             "challenge": "الحفاظ على مكانة براند عريق وزيادة المبيعات المباشرة وحركة المرور.",
             "solution": "إطلاق 12 حملة إعلانية متكاملة تشمل مبيعات مباشرة وزيادة الوعي بالعلامة التجارية.",
             "results": [
@@ -108,7 +108,7 @@ export const caseStudiesData = {
             "category": "تيك توك",
             "headline": "الوصول الواسع والمستهدف لكليات العناية الطبية",
             "metric": { "label": "التحويلات", "value": "9.8K" },
-            "image": "https://landing.mtgar.com/New%20Inaya.PNG",
+            "image": "/inaya-ads.png",
             "challenge": "استهداف الطلاب المهتمين بالتعليم الطبي في السعودية وتحقيق معدلات تسجيل عالية.",
             "solution": "تنفيذ 5 حملات احترافية بمحتوى عصري وجذاب يناسب جمهور تيك توك.",
             "results": [
@@ -127,7 +127,7 @@ export const caseStudiesData = {
             "category": "Google",
             "headline": "Managing Large Budgets & Growth Strategies for Real Estate",
             "metric": { "label": "Ad Spend", "value": "4M+" },
-            "image": "https://landing.mtgar.com/real-estate-stats.png",
+            "image": "/images/case-studies/real-estate-stats.png",
             "challenge": "Managing significant budgets for a major real estate company, with a focus on sustainable ROI.",
             "solution": "Implementing a multi-channel precision targeting strategy focused on high-quality leads.",
             "results": [
@@ -144,7 +144,7 @@ export const caseStudiesData = {
             "category": "Meta",
             "headline": "Integrated Campaign for Leading Brand Achieving 14x ROAS",
             "metric": { "label": "ROAS", "value": "14x" },
-            "image": "https://landing.mtgar.com/cosmetics-revenue.jpg",
+            "image": "/images/case-studies/cosmetics-revenue.png",
             "challenge": "Expanding sales for makeup and deodorant products while maintaining high profitability.",
             "solution": "Using precise targeting and creative content focused on product benefits and USP.",
             "results": [
@@ -161,7 +161,7 @@ export const caseStudiesData = {
             "category": "TikTok",
             "headline": "Scaling Sales for Consumer Products & Tissues Sector",
             "metric": { "label": "Purchases", "value": "6K" },
-            "image": "https://landing.mtgar.com/ecommerce-tissues.jpg",
+            "image": "/images/case-studies/ecommerce-tissues.png",
             "challenge": "Need to rapidly increase sales and reach for everyday consumer goods.",
             "solution": "Launching high-performance campaigns with attractive offers and streamlined ordering.",
             "results": [
@@ -178,7 +178,7 @@ export const caseStudiesData = {
             "category": "Google",
             "headline": "Exceptional Results for Luxury Jewelry Brand via Google Ads",
             "metric": { "label": "Rev Growth", "value": "+250%" },
-            "image": "https://landing.mtgar.com/google-jewelry.png",
+            "image": "/images/case-studies/google-jewelry.png",
             "challenge": "Optimizing search performance for a luxury brand to drive high-ticket sales.",
             "solution": "Strategic keyword targeting and optimized landing pages for maximum conversion.",
             "results": [
@@ -195,7 +195,7 @@ export const caseStudiesData = {
             "category": "Snapchat",
             "headline": "Sustainable Growth and Engagement via Annual Campaign",
             "metric": { "label": "Reach Expansion", "value": "+190%" },
-            "image": "https://landing.mtgar.com/snapchat-balila.png",
+            "image": "/images/case-studies/snapchat-balila.png",
             "challenge": "Building a continuous relationship with customers throughout the year (365 days).",
             "solution": "Developing fresh creative content and interactive methods tailored for Snapchat.",
             "results": [
@@ -212,7 +212,7 @@ export const caseStudiesData = {
             "category": "Meta",
             "headline": "Integrated Campaigns for Heritage Saudi Perfume Brand",
             "metric": { "label": "Reach", "value": "2.25M" },
-            "image": "https://landing.mtgar.com/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D9%84%D9%84%D8%B9%D9%88%D8%AF.png",
+            "image": "/saudi-oud.png",
             "challenge": "Maintaining brand authority while boosting direct sales and web traffic.",
             "solution": "Executing 12 integrated campaigns covering direct sales and brand awareness.",
             "results": [
@@ -229,7 +229,7 @@ export const caseStudiesData = {
             "category": "TikTok",
             "headline": "Massive Targeted Reach for Medical Care Colleges",
             "metric": { "label": "Conversions", "value": "9.8K" },
-            "image": "https://landing.mtgar.com/New%20Inaya.PNG",
+            "image": "/inaya-ads.png",
             "challenge": "Targeting students interested in medical education in KSA with high enrollment goals.",
             "solution": "Executing 5 professional campaigns with modern, engaging content for TikTok.",
             "results": [
